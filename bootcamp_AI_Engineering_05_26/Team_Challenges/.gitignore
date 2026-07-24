@@ -1,0 +1,10 @@
+bootcamp_AI_Engineering/
+Sprint05_Proyecto_Modularizacion/
+bootcamp_AI_Engineering_05_26/01_Python_IA_Generativa/
+bootcamp_AI_Engineering_05_26/02_Herramientas_Avanzadas/
+bootcamp_AI_Engineering_05_26/03_Prompt_&_Context_Engine/
+bootcamp_AI_Engineering_05_26/Masterclasses/
+
+.ipynb_checkpoints/
+__pycache__/
+*.pyc
